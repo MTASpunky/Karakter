@@ -33,4 +33,5 @@ Döndürme: A / D, yön tuşları, döndürme butonları veya panel dışında s
 
 Kapatma / İptal: İPTAL veya ESC (zorunlu mod hariç)
 <img width="1366" height="768" alt="mta-screen_2026-12-03_22-11-56" src="https://github.com/user-attachments/assets/e6e9ee21-4b10-4ca1-b200-53f4e7c79d9c" />
+Video Link:https://www.blogger.com/video.g?token=AD6v5dw2APjbmESs7RnF3nVI2HXGV9NR24thwV5Nmizrc_rUP3mKIo0T80t5FHjsazffNYQNFRE7kBwSA4aZPDQYyx7ru_2MgJpNIJj0aeQVJkTGhSwxS9cupynO6IHqku8exGh8ZB0h&origin=mtaspunky.blogspot.com
 
