@@ -22,8 +22,8 @@ Kabine Geçiş ve Kamera Ayarı: Sunucu tarafı oyuncunun önceki konumunu yedek
 Özelleştirme ve Canlı Önizleme: Kullanıcı mod, parça, vücut preset'i, manuel Skin ID veya ton seçtikçe model, stat ve shader önizlemeleri anlık olarak güncellenir; karakter istenen açıya döndürülerek incelenir.
 
 Kaydetme veya İptal: KAYDET butonuna basıldığında seçimler doğrulanır, Karakter.dat dosyasına yazılır, diğer oyuncularla senkronize edilir ve oyuncu önceki konumuna döndürülür. İPTAL veya ESC (zorunlu olmayan modda) ile değişiklik yapılmadan çıkış sağlanır.
-
-Kendi Siten İçin Kısa Tanıtım 
+-----------------------------
+Kısa Tanıtım 
 MTA:SA Karakter Sistemi
 CJ kıyafet/vücut özelleştirme, Erkek & Kadın skin seçimi, manuel Skin ID girişi, ton shader efekti, kabin kamerası ile karakter döndürme ve ErkekListe.txt / KadinListe.txt üzerinden özel model (TXD/DFF) desteği sunan karakter paneli. Veriler hesap bazında dosyaya kalıcı olarak kaydedilir.
 
