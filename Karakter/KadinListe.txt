@@ -1,0 +1,25 @@
+-- Kadın Skin Listesi (Deneme ve Özelleştirme)
+-- Format: no | panelIsmi | skinID | txdYolu(opsiyonel) | dffYolu(opsiyonel)
+-- Normal GTA kadın skinleri için ilk 3 sütun yeterlidir.
+-- İsterseniz son 2 sütuna özel .txd ve .dff dosyası ekleyip meta.xml içine tanımlayabilirsiniz.
+-- Örnek özel kadın skin: 20 | Özel Kadın 1 | 12 | skins/kadin1.txd | skins/kadin1.dff
+
+1  | Genç Siyah Elbise (12)      | 12
+2  | Kot & Beyaz Tişört (41)     | 41
+3  | Sarışın Günlük (56)         | 56
+4  | Şık Sosyete (91)            | 91
+5  | Sarışın Beyaz Tişört (93)   | 93
+6  | Ofis / İş Kadını (141)      | 141
+7  | Resmi Takımlı (150)         | 150
+8  | Zarif Beyaz Bluz (192)      | 192
+9  | Kızıl Saçlı Kadın (193)     | 193
+10 | Şapkalı Spor Tarz (190)     | 190
+11 | Kot Ceketli Kadın (233)     | 233
+12 | Modern Şık Kadın (216)      | 216
+13 | Siyah Abiye / Elbise (40)   | 40
+14 | Spor Koşucu Kadın (55)      | 55
+15 | Klasik Sokak Kadın (13)     | 13
+16 | Günlük Rahat Tarz (69)      | 69
+17 | Personel / Klasik (211)     | 211
+18 | Kısa Saçlı Tarz (263)       | 263
+19 | Klasik Takımlı (9)          | 9

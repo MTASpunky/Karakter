@@ -1,0 +1,12 @@
+<meta>
+    <info author="MTASpunky" type="script" name="Karakter Sistemi" version="2.0" />
+
+    <script src="config.lua" type="shared" />
+    <script src="server.lua" type="server" />
+    <script src="client.lua" type="client" />
+    <script src="karakter_panel.lua" type="client" />
+
+    <file src="ton.fx" />
+    <file src="ErkekListe.txt" />
+    <file src="KadinListe.txt" />
+</meta>

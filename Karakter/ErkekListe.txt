@@ -1,0 +1,30 @@
+-- Erkek Skin Listesi (CJ Dışında Erkek Skinleri)
+-- Format: no | panelIsmi | skinID | txdYolu(opsiyonel) | dffYolu(opsiyonel)
+-- Normal GTA erkek skinleri için ilk 3 sütun yeterlidir.
+-- İsterseniz son 2 sütuna özel .txd ve .dff dosyası ekleyip meta.xml içine tanımlayabilirsiniz.
+-- Örnek özel erkek skin: 25 | Özel Erkek 1 | 210 | skins/erkek1.txd | skins/erkek1.dff
+
+1  | Spor Kapşonlu (21)        | 21
+2  | Kaykaycı / Sokak (23)     | 23
+3  | Kapşonlu Genç (29)        | 29
+4  | Gömlekli Şık (46)         | 46
+5  | Klasik Gündelik (60)      | 60
+6  | Takımlı İş Adamı (98)     | 98
+7  | Ceketli Genç (101)        | 101
+8  | Grove Yeşil Tarz (107)    | 107
+9  | Aztecas Sokak (115)       | 115
+10 | Mafya / Siyah Ceket (124) | 124
+11 | Resmi Takım (147)         | 147
+12 | Beyaz Tişörtlü (170)      | 170
+13 | Ceket & Kot (184)         | 184
+14 | Modern Gözlüklü (240)     | 240
+15 | Motorcu / Deri (247)      | 247
+16 | Gösterişli Tarz (249)     | 249
+17 | Atletik / Cesar (292)     | 292
+18 | Wu Zi Mu / Takım (294)    | 294
+19 | Claude / Deri (299)       | 299
+20 | Şık Mafya (302)           | 302
+21 | Polis Memuru (280)        | 280
+22 | Özel Harekat / SWAT (285) | 285
+23 | Ajan / Siyah Takım (165)  | 165
+24 | Takımlı Koruma (163)      | 163
